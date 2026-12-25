@@ -11,7 +11,7 @@ ReadStack is a Spanish-language, multiuser personal book catalog: organize a col
 | | |
 | --- | --- |
 | Email | `demo@readstack.com` |
-| Password | Pending production security verification |
+| Password | `Readstack123` |
 
 The demo is a shared, editable account: visitors can change or delete its books and reviews. Do not add private or sensitive information. Its sample library is being populated and has not yet been verified as complete.
 
